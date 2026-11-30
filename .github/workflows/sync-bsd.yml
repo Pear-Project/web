@@ -4,9 +4,6 @@ name: Sync BSD (UltraC0re) download table
 # `iso-latest` release of pearOS-bsd/iso. An image whose download link does not answer is listed
 # as "Unavailable", also when there is no release at all. Scheduled hourly (GitHub may delay it).
 on:
-# version, size and SHA-256 (of the .iso.xz) per architecture; an architecture without an image
-# is listed as "Unavailable". Hourly, so a new build shows up on the site within the hour.
-on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
