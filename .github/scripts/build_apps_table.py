@@ -52,12 +52,13 @@ PICTURE = {
     "Archive Utility": "archiveutility-settings", "Dictionary": "dictionary-pear", "Script Editor": "scripteditor-window",
     "Activity Monitor": "activitymonitor-window", "Console": "console-window", "Tips": "tips-window",
     "Weather": "weather-window", "Stocks": "stocks-main", "VoiceMemos": "voicememos-window", "Home": "home-window",
-    "Disk Utility": "diskutility-window", "Keychain Access": "keychainaccess-window",
-    "System Information": "systeminformation-window", "Clock": "clock-world",
+    "Clock": "clock-world",
     "Migration Assistant": "migrationassistant-window", "AirPort Utility": "airportutility-window",
     "Boot Camp Assistant": "bootcampassistant-window",
 }
 # written and built by us, no window or no picture yet
+# written but not yet built and checked on a Mac VM with a valid picture: shown as "Not yet" until then
+UNVERIFIED = {"Disk Utility", "Keychain Access", "System Information"}
 BUILT = {"Apps", "Mission Control", "Siri", "Time Machine", "AirDrop", "All My Files", "Computer", "Network", "Recents",
          "iCloud Drive", "About This Mac", "Screenshot", "DiskImageMounter", "Terminal", "Memory Slot Utility"}
 
@@ -153,7 +154,9 @@ def main():
         path = path_of(r)
         status = r["status"].lower()
         key = PICTURE.get(name)
-        if name in ON_PEAROS:
+        if name in UNVERIFIED:
+            state = "todo"
+        elif name in ON_PEAROS:
             state = "pear"
         elif key and os.path.exists(os.path.join(PICS, key + ".png")):
             state = "mac"
