@@ -53,7 +53,9 @@ PICTURE = {
     "Activity Monitor": "activitymonitor-window", "Console": "console-window", "Tips": "tips-window",
     "Weather": "weather-window", "Stocks": "stocks-main", "VoiceMemos": "voicememos-window", "Home": "home-window",
     "Disk Utility": "diskutility-window", "Keychain Access": "keychainaccess-window",
-    "System Information": "systeminformation-window",
+    "System Information": "systeminformation-window", "Clock": "clock-world",
+    "Migration Assistant": "migrationassistant-window", "AirPort Utility": "airportutility-window",
+    "Boot Camp Assistant": "bootcampassistant-window",
 }
 # written and built by us, no window or no picture yet
 BUILT = {"Apps", "Mission Control", "Siri", "Time Machine", "AirDrop", "All My Files", "Computer", "Network", "Recents",
