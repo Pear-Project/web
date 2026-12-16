@@ -81,6 +81,22 @@ def path_of(r):
     return base.rstrip("/") + "/" + r["name"] + ".app"
 
 
+def auto_picture(name):
+    """pictures are named <slug>-<what>.png (cropped, for the site) with <slug>-<what>-full.png beside them and
+    <slug>-apple-*.png for Apple's reference (never used): pick the first window-like one."""
+    import glob
+    slug = re.sub(r"[^a-z0-9]", "", name.lower())
+    names = sorted(os.path.basename(f)[:-4] for f in glob.glob(os.path.join(PICS, slug + "-*.png")))
+    names = [n for n in names if not n.endswith("-full") and "-apple" not in n and "probe" not in n and "-v0" not in n]
+    if not names:
+        return None
+    for pref in ("window", "main", "basic", "grid", "world"):
+        for n in names:
+            if n.startswith(slug + "-" + pref):
+                return n
+    return names[0]
+
+
 def thumb(key):
     src = os.path.join(PICS, key + ".png")
     if not os.path.exists(src):
@@ -153,7 +169,7 @@ def main():
         name, ours = r["name"], r["ours"]
         path = path_of(r)
         status = r["status"].lower()
-        key = PICTURE.get(name)
+        key = PICTURE.get(name) or auto_picture(name)
         if name in UNVERIFIED:
             state = "todo"
         elif name in ON_PEAROS:
