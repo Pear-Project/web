@@ -56,6 +56,8 @@ ON_PEAROS = {
     "Keychain Access": "keychainaccess-pearos",
     "Music": "music-pearos",
     "Notes": "notes-pearos",
+    "Terminal": "terminal-pearos",
+    "Dictionary": "dictionary-pearos",
     "Paired Devices": "paireddevices-pearos",
     "AppleScript Utility": "pearscriptutility-pearos",
     "Podcasts": "podcasts-pearos",
