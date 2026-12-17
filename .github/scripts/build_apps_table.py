@@ -76,6 +76,21 @@ ON_PEAROS = {
     "News": "news-pearos",
     "Photo Booth": "photobooth-pearos",
     "VoiceMemos": "voicememos-pearos",
+    # 2026-12-18: re-run of apps main on ISO 37 (dv17): the window opens, pictures ~/.pear/pics/apps/<key>.png (APPS-ON-PEAROS.md)
+    "AirPort Utility": "airportutility-pearos",
+    "App Store": "appstore-pearos",
+    "Boot Camp Assistant": "bootcampassistant-pearos",
+    "Calibration Assistant": "calibrationassistant-pearos",
+    "Clock": "clock-pearos",
+    "ColorSync Utility": "colorsyncutility-pearos",
+    "Contacts": "contacts-pearos",
+    "Display Calibrator": "displaycalibrator-pearos",
+    "Freeform": "freeform-pearos",
+    "Messages": "messages-pearos",
+    "Migration Assistant": "migrationassistant-pearos",
+    "Passwords": "passwords-pearos",
+    "Phone": "phone-pearos",
+    "Photos": "photos-pearos",
 }
 
 # picture of our app (cropped PNG made on the macOS virtual machine) by inventory name
