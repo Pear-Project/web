@@ -43,6 +43,28 @@ ON_PEAROS = {
     "ControlCenter": "cctiles-light",
     "NotificationCenter": "desktop-light",
     "WindowManager": "desktop-light",
+    # our Mach-O applications run on pearOS (pictures taken on the ISO VM, ~/.pear/pics/apps/<key>.png; docs/development/APPS-ON-PEAROS.md)
+    "Audio MIDI Setup": "audiomidisetup-pearos",
+    "Books": "books-pearos",
+    "Calculator": "calculator-pearos",
+    "Calendar": "calendar-pearos",
+    "Digital Color Meter": "digitalcolormeter-pearos",
+    "Disk Utility": "diskutility-pearos",
+    "Grapher": "grapher-pearos",
+    "Home": "home-pearos",
+    "Image Capture": "imagecapture-pearos",
+    "Keychain Access": "keychainaccess-pearos",
+    "Music": "music-pearos",
+    "Notes": "notes-pearos",
+    "Paired Devices": "paireddevices-pearos",
+    "AppleScript Utility": "pearscriptutility-pearos",
+    "Podcasts": "podcasts-pearos",
+    "Stickies": "stickies-pearos",
+    "System Information": "systeminformation-pearos",
+    "TV": "tv-pearos",
+    "Ticket Viewer": "ticketviewer-pearos",
+    "Tips": "tips-pearos",
+    "Weather": "weather-pearos",
 }
 
 # picture of our app (cropped PNG made on the macOS virtual machine) by inventory name
@@ -181,7 +203,7 @@ def main():
         else:
             state = "todo"
         counts[state] += 1
-        shown = name if name in ON_PEAROS else (ours or name)
+        shown = name if name in ON_PEAROS and not str(ON_PEAROS[name]).endswith("-pearos") else (ours or name)
         if state == "pear":
             s = '<span class="apps-s pear"><i></i>Runs on pearOS</span>'
         elif state == "mac":
@@ -193,7 +215,12 @@ def main():
         pic = CLOCK if state == "todo" else '<span class="apps-nw">no window</span>'
         if state == "pear" and ON_PEAROS[name]:
             k = ON_PEAROS[name]
-            pic = ('<a class="apps-pic" href="../assets/images/bsd/%s.webp" target="_blank" rel="noopener noreferrer">'
+            if k.endswith("-pearos") and thumb(k):
+                pic = ('<a class="apps-pic" href="../assets/images/bsd/apps/%s.webp" target="_blank" rel="noopener noreferrer">'
+                       '<img src="../assets/images/bsd/apps/%s-s.webp" width="112" height="72" loading="lazy" decoding="async" alt="%s on pearOS"></a>'
+                       % (k, k, html.escape(name)))
+            else:
+              pic = ('<a class="apps-pic" href="../assets/images/bsd/%s.webp" target="_blank" rel="noopener noreferrer">'
                    '<img src="../assets/images/bsd/%s-s.webp" width="112" height="72" loading="lazy" decoding="async" alt="%s on pearOS"></a>'
                    % (k, k, html.escape(name)))
         elif key and thumb(key):
