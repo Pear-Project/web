@@ -58,7 +58,7 @@ PICTURE = {
 }
 # written and built by us, no window or no picture yet
 # written but not yet built and checked on a Mac VM with a valid picture: shown as "Not yet" until then
-UNVERIFIED = {"Chess", "Photo Booth"}
+UNVERIFIED = {"Chess", "Photo Booth", "Tips", "Weather", "Stocks", "VoiceMemos", "Maps", "Books", "News", "Podcasts", "Music", "TV"}  # these still show invented content in the merged version: back to "Not yet" until the fake-free rebuild is merged and its pictures retaken
 BUILT = {"Apps", "Mission Control", "Siri", "Time Machine", "AirDrop", "All My Files", "Computer", "Network", "Recents",
          "iCloud Drive", "About This Mac", "Screenshot", "DiskImageMounter", "Terminal", "Memory Slot Utility"}
 
