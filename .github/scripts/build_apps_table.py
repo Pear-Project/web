@@ -58,7 +58,7 @@ PICTURE = {
 }
 # written and built by us, no window or no picture yet
 # written but not yet built and checked on a Mac VM with a valid picture: shown as "Not yet" until then
-UNVERIFIED = {"Photo Booth"}  # still invented content or not rebuilt: back to "Not yet" until fixed
+UNVERIFIED = set()  # still invented content or not rebuilt: back to "Not yet" until fixed
 BUILT = {"Apps", "Mission Control", "Siri", "Time Machine", "AirDrop", "All My Files", "Computer", "Network", "Recents",
          "iCloud Drive", "About This Mac", "Screenshot", "DiskImageMounter", "Terminal", "Memory Slot Utility", "Automator Installer"}
 
