@@ -66,6 +66,16 @@ ON_PEAROS = {
     "Ticket Viewer": "ticketviewer-pearos",
     "Tips": "tips-pearos",
     "Weather": "weather-pearos",
+    "Console": "console-pearos",
+    "Activity Monitor": "activitymonitor-pearos",
+    "Script Editor": "scripteditor-pearos",
+    "TextEdit": "textedit-pearos",
+    "Reminders": "reminders-pearos",
+    "Stocks": "stocks-pearos",
+    "Maps": "maps-pearos",
+    "News": "news-pearos",
+    "Photo Booth": "photobooth-pearos",
+    "VoiceMemos": "voicememos-pearos",
 }
 
 # picture of our app (cropped PNG made on the macOS virtual machine) by inventory name
