@@ -98,6 +98,17 @@ ON_PEAROS = {
     "Games": "pames-pearos",
     "Mail": "mail-pearos",
     "Shortcuts": "shortcuts-pearos",
+    # 2026-12-18 (apps pass on ISO 38 + cache5, own VM): the window shows as on the Mac VM (APPS-ON-PEAROS.md)
+    "Screen Time": "screentime-pearos", "Batteries": "batteries-pearos", "Memory Slot Utility": "memoryslotutility-pearos",
+    "Folder Actions Setup": "folderactionssetup-pearos", "StageManagerOnboarding": "stagemanageronboarding-pearos",
+    "Expansion Slot Utility": "expansionslotutility-pearos", "Bluetooth File Exchange": "bluetoothfileexchange-pearos",
+    "AddPrinter": "addprinter-pearos", "Directory Utility": "directoryutility-pearos", "DVD Player": "dvdplayer-pearos",
+    "Desk View": "deskview-pearos", "Certificate Assistant": "certificateassistant-pearos", "Enhanced Logging": "enhancedlogging-pearos",
+    "Apple Diagnostics": "applediagnostics-pearos", "PreviewShell": "previewshell-pearos", "Pro Display Calibrator": "prodisplaycalibrator-pearos",
+    "iPhone Mirroring": "phonemirroring-pearos", "Print Center": "printcenter-pearos", "WidgetKit Simulator": "widgetkitsimulator-pearos",
+    "Screen Sharing": "screensharing-pearos", "Feedback Assistant": "feedbackassistant-pearos", "FaceTime": "faketime-pearos",
+    "Setup Assistant": "setupassistant-pearos", "Journal": "journal-pearos", "Magnifier": "magnifier-pearos", "HanjaTool": "hanjatool-pearos",
+    "Accessibility Tutorial": "accessibilitytutorial-pearos", "Panel Editor": "paneleditor-pearos",
 }
 
 # picture of our app (cropped PNG made on the macOS virtual machine) by inventory name
