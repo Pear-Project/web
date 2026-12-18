@@ -91,6 +91,13 @@ ON_PEAROS = {
     "Passwords": "passwords-pearos",
     "Phone": "phone-pearos",
     "Photos": "photos-pearos",
+    # 2026-12-18 (cache5 night): the window shows on the ISO VM (cache disk with AppKit's nibs and more fonts; darwinator that takes more than 64 ports in a message; glyphs with the missing names)
+    "Dictionary": "dictionary-pearos",
+    "Font Book": "fontbook-pearos",
+    "FindMy": "findit-pearos",
+    "Games": "pames-pearos",
+    "Mail": "mail-pearos",
+    "Shortcuts": "shortcuts-pearos",
 }
 
 # picture of our app (cropped PNG made on the macOS virtual machine) by inventory name
