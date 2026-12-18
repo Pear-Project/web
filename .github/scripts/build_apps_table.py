@@ -110,7 +110,7 @@ PICTURE = {
     "Clock": "clock-world",
     "Migration Assistant": "migrationassistant-window", "AirPort Utility": "airportutility-window",
     "Boot Camp Assistant": "bootcampassistant-window", "AppleScript Utility": "pearscriptutility-window",
-    "FindMy": "findit-signedout", "Freeform": "peeform-boards", "App Store": "pearstore-discover", "Journal": None, "ColorSync Utility": "colorpinkutility-profiles",
+    "FindMy": "findit-signedout", "Freeform": "peeform-boards", "App Store": "pearstore-discover", "Journal": None, "FaceTime": "faketime-window", "iPhone Mirroring": "phonemirroring-window", "Screen Sharing": "screensharing-window", "Accessibility Tutorial": "accessibilitytutorial-window", "Magnifier": "magnifier-window", "Print Center": "printcenter-window", "ColorSync Utility": "colorpinkutility-profiles",
 }
 # written and built by us, no window or no picture yet
 # written but not yet built and checked on a Mac VM with a valid picture: shown as "Not yet" until then
