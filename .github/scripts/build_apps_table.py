@@ -107,7 +107,7 @@ PICTURE = {
     "Archive Utility": "archiveutility-settings", "Dictionary": "dictionary-pear", "Script Editor": "scripteditor-window",
     "Activity Monitor": "activitymonitor-window", "Console": "console-window", "Tips": "tips-window",
     "Weather": "weather-window", "Stocks": "stocks-main", "VoiceMemos": "voicememos-window", "Home": "home-window",
-    "Clock": "clock-world",
+    "Clock": "clock-world", "Safari": "pafari-window",
     "Migration Assistant": "migrationassistant-window", "AirPort Utility": "airportutility-window",
     "Boot Camp Assistant": "bootcampassistant-window", "AppleScript Utility": "pearscriptutility-window",
     "FindMy": "findit-signedout", "Freeform": "peeform-boards", "App Store": "pearstore-discover", "Journal": None, "FaceTime": "faketime-window", "iPhone Mirroring": "phonemirroring-window", "Screen Sharing": "screensharing-window", "Accessibility Tutorial": "accessibilitytutorial-window", "Magnifier": "magnifier-window", "Print Center": "printcenter-window", "ColorSync Utility": "colorpinkutility-profiles",
