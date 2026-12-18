@@ -33,6 +33,13 @@ PATHS = {
 }
 
 # applications that run on pearOS itself in the current image (real pearOS pictures already on the page)
+# the apps the image build (iso/build.sh) really builds and installs: build-bsd.sh in apps (Finder, Dock, Control Center,
+# Notification Center, Preview, Spotlight, SystemUIServer, WindowManager, launchers, screencapture, Settings) and the
+# GNUstep ones (Terminal, TextEdit, loginwindow).  Every other app of ON_PEAROS is a Mach-O built on the Mac VM and run
+# on the development image: the table says so.  Extend this set when an app gets a build-bsd.sh and the iso builds it.
+IN_IMAGE = {"Finder", "Dock", "ControlCenter", "NotificationCenter", "Preview", "Spotlight", "SystemUIServer",
+            "WindowManager", "loginwindow", "Terminal", "TextEdit"}
+
 ON_PEAROS = {
     "Finder": "column-light",
     "Dock": "desktop-light",
@@ -250,7 +257,8 @@ def main():
         counts[state] += 1
         shown = name if name in ON_PEAROS and not str(ON_PEAROS[name]).endswith("-pearos") else (ours or name)
         if state == "pear":
-            s = '<span class="apps-s pear"><i></i>Runs on pearOS</span>'
+            s = '<span class="apps-s pear"><i></i>Runs on pearOS%s</span>' % (
+                "" if name in IN_IMAGE else ' <em>· development build, not in the image yet</em>')
         elif state == "mac":
             s = '<span class="apps-s mac"><i></i>Ours <em>· built, tried on a Mac VM</em></span>'
         else:
