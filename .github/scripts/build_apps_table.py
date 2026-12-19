@@ -55,6 +55,7 @@ ON_PEAROS = {
     "Image Capture": "imagecapture-pearos",
     "Keychain Access": "keychainaccess-pearos",
     "KeyboardSetupAssistant": "keyboardsetupassistant-pearos",
+    "System Settings": "systemsettings-pearos",
     "Music": "music-pearos",
     "Notes": "notes-pearos",
     "Terminal": "terminal-pearos",
