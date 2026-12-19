@@ -54,6 +54,7 @@ ON_PEAROS = {
     "Home": "home-pearos",
     "Image Capture": "imagecapture-pearos",
     "Keychain Access": "keychainaccess-pearos",
+    "KeyboardSetupAssistant": "keyboardsetupassistant-pearos",
     "Music": "music-pearos",
     "Notes": "notes-pearos",
     "Terminal": "terminal-pearos",
