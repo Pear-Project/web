@@ -126,6 +126,10 @@ ON_PEAROS = {
     "universalAccessAuthWarn": "universalaccessauthwarn-pearos",
     "VoiceOver Quickstart": "voiceoverquickstart-pearos",
     "WorkoutAlert-Mac": "workoutalert-pearos",
+    # 2026-12-19: re-checked on ISO 46 (dv26.iso + cache6.img, own VM): started as alex, window or menu bar item seen (APPS-ON-PEAROS.md)
+    "Safari": "pafari-pearos", "Automator": "automator-pearos", "Screenshot": "screenshot-pearos",
+    "CoreLocationAgent": "corelocationagent-pearos", "KerberosMenuExtra": "kerberosmenuextra-pearos",
+    "PasswordsMenuBarExtra": "passwordsmenubarextra-pearos", "WeatherMenu": "weathermenu-pearos",
 }
 
 # picture of our app (cropped PNG made on the macOS virtual machine) by inventory name
