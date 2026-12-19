@@ -109,6 +109,21 @@ ON_PEAROS = {
     "Screen Sharing": "screensharing-pearos", "Feedback Assistant": "feedbackassistant-pearos", "FaceTime": "faketime-pearos",
     "Setup Assistant": "setupassistant-pearos", "Journal": "journal-pearos", "Magnifier": "magnifier-pearos", "HanjaTool": "hanjatool-pearos",
     "Accessibility Tutorial": "accessibilitytutorial-pearos", "Panel Editor": "paneleditor-pearos",
+    # 2026-12-19: started FROM THE IMAGE (ISO 40, dv20: iso/apps-loop.sh built them), window shown; ~/.pear/apps39/results.log
+    "Automator Application Stub": "automatorstub-pearos",
+    "BluetoothSetupAssistant": "bluetoothsetupassistant-pearos",
+    "BluetoothUIServer": "bluetoothuiserver-pearos",
+    "Captive Network Assistant": "captivenetworkassistant-pearos",
+    "CinematicFramingOnboardingUI": "cinematicframingonboarding-pearos",
+    "ContinuityCaptureOnboardingUI": "continuitycaptureonboarding-pearos",
+    "Erase Assistant": "eraseassistant-pearos",
+    "CIMFindInputCodeTool": "findinputcode-pearos",
+    "50onPaletteServer": "kanapalette-pearos",
+    "Problem Reporter": "problemreporter-pearos",
+    "Summary Service": "summaryservice-pearos",
+    "universalAccessAuthWarn": "universalaccessauthwarn-pearos",
+    "VoiceOver Quickstart": "voiceoverquickstart-pearos",
+    "WorkoutAlert-Mac": "workoutalert-pearos",
 }
 
 # picture of our app (cropped PNG made on the macOS virtual machine) by inventory name
