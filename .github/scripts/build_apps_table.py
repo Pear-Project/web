@@ -309,6 +309,7 @@ def main():
         'A clock means we have not started it. Pictures are our own version of the app; apart from the ones marked '
         '“Runs on pearOS”, they were made on a macOS virtual machine, and each one is replaced by a pearOS picture '
         'once the app runs there. No Apple files are part of pearOS.</p>'
+        '<details class="apps-more" style="margin-top:16px"><summary style="cursor:pointer;font-weight:600;font-size:.875rem;padding:10px 14px;border:1px solid var(--border);border-radius:8px">Show the list of applications</summary>'
         '<div class="apps-bar"><input type="search" id="apps-q" placeholder="Search app or path, e.g. Notes or /System/Library" '
         'aria-label="Search applications by name or path" autocomplete="off">'
         '<div class="apps-chips" role="group" aria-label="Filter"><button type="button" data-f="all" aria-pressed="true">All</button>'
@@ -320,7 +321,7 @@ def main():
         '<th scope="col">Picture</th></tr></thead><tbody id="apps-body">%s</tbody></table>'
         '<div class="apps-none" id="apps-none" hidden>No application matches.</div></div>'
         '<p class="apps-note">Locations are where the application sits in macOS 26.7.2; pearOS keeps the same paths. '
-        'Name changes follow the trademark list (for example Safari is Pafari).</p>%s</div></section>'
+        'Name changes follow the trademark list (for example Safari is Pafari).</p></details>%s</div></section>'
         % (total, counts["mac"] + counts["pear"], counts["pear"], counts["todo"], "".join(body), JS)
     )
     block = "<!--apps:begin-->" + sec + "<!--apps:end-->"
