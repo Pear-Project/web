@@ -1,0 +1,31 @@
+[
+ {"slug": "macos-services-on-freebsd", "date": "2026-12-23",
+  "title": "More macOS services now run on pearOS BSD",
+  "description": "Certificate checks, keychain, libxpc, coreservicesd, system fonts and network interfaces on pearOS BSD, the open-source implementation of macOS on FreeBSD.",
+  "intro": "pearOS BSD replaces the parts of macOS one by one with open code that speaks the same protocols and uses the same files. This round moved the security services, the XPC library, the CarbonCore server, the fonts and the network interfaces forward.",
+  "sections": [
+   ["Certificates and keychain", "Certificate evaluation (trustd) gives the same answers as macOS 26 in 103 test cases, including expired, revoked and untrusted chains. The keychain daemons and the authorization service also run on pearOS."],
+   ["libxpc", "All 800 functions of our libxpc are written. The Dock, the Finder and the system daemons of a test system run on it. A few differences from Apple's behaviour are listed in the repository documentation."],
+   ["coreservicesd", "Our coreservicesd is now the default. Apple's Finder and Dock work on it: new folder, rename and Trash behave as before."],
+   ["Fonts", "Open fonts stand in for Apple's system fonts, with the same line heights. Chinese, Japanese, Korean and emoji fonts are still missing."],
+   ["Network", "The kernel module shows programs the network interfaces the way macOS does, with XNU structures and names such as en0. Apple's ifconfig, netstat, route and ping run on it."]],
+  "status": "This work is in the development branches and was tested in virtual machines. It is not in the downloadable image yet."},
+ {"slug": "all-finder-tests-pass", "date": "2026-12-16",
+  "title": "All 38 Finder tests pass on pearOS BSD",
+  "description": "The automated test that drives the Finder like a user passed all 38 scenarios on a pearOS BSD development image.",
+  "intro": "An end-to-end test drives the Finder the way a person does: opening folders, moving and resizing windows, using menus and the keyboard. All 38 scenarios passed in one full run on an otherwise idle machine.",
+  "sections": [
+   ["Window tiling", "Dragging a window to a screen edge tiles it again after long sessions. The window manager had looked for the window under the pointer among only the first 64 windows it had seen."],
+   ["Lost wake-ups", "Messages the kernel sends itself now wake the port set that listens for them. Before, a program could answer seven seconds late and some window commands were lost."],
+   ["Keyboard focus", "When the window that has the keyboard closes, the keyboard returns to the previous window of the same program."]],
+  "status": "One full run, on a development image, not a release."},
+ {"slug": "sound-and-control-center", "date": "2026-12-15",
+  "title": "Sound and Control Center on pearOS BSD",
+  "description": "Our own coreaudiod plays and records sound for Core Audio on pearOS BSD, and Control Center responds to clicks and volume keys.",
+  "intro": "Sound now goes through our own coreaudiod, which speaks to the Core Audio of your Mac's frameworks, and Control Center reacts to the pointer and to the volume keys.",
+  "sections": [
+   ["Sound", "Playback, including two programs at once, and recording. Tested in a virtual machine, not on real sound hardware."],
+   ["Control Center and volume keys", "The clock opens Notification Center, the Wi-Fi item opens its page, the sound output list and the volume slider work. The volume and mute keys change the level and show a banner. Now Playing previous and next do nothing yet."],
+   ["Quick Look", "A picture shows in the preview panel instead of a spinner. The keys after it are still unreliable."]],
+  "status": "Development branches. The sound path was tested with simulated key presses, not a physical keyboard."}
+]
