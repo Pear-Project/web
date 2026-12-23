@@ -49,6 +49,13 @@ def page(depth, title, desc, url, main, ld, kind="website", extra=""):
     return out
 
 
+def ad():
+    shell = read("bsd/index.html")
+    i = shell.index(">Advertisement</span>")
+    i = shell.rindex("<section", 0, i)
+    return shell[i:shell.index("</section>", i) + len("</section>")]
+
+
 def crumbs(*items):
     return {"@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(items)]}
@@ -71,12 +78,15 @@ def main():
                '<a class="hover:underline" href="../">Blog</a></nav>'
                '<h1 class="text-3xl font-semibold mt-3">%s</h1><p class="text-muted-foreground text-xs mt-2"><time datetime="%s">%s</time></p>'
                '<p class="mt-6">%s</p>' % (e(p["title"]), p["date"], nice(p["date"]), e(p["intro"])))
-        art += "".join('<h2 class="text-xl font-semibold" style="margin-top:32px">%s</h2><p class="text-muted-foreground mt-2">%s</p>'
-                       % (e(h), e(t)) for h, t in p["sections"])
+        parts = ['<h2 class="text-xl font-semibold" style="margin-top:32px">%s</h2><p class="text-muted-foreground mt-2">%s</p>'
+                 % (e(h), e(t)) for h, t in p["sections"]]
+        parts.insert((len(parts) + 1) // 2, '<div style="margin-top:32px">%s</div>' % ad())
+        art += "".join(parts)
         art += ('<p class="text-muted-foreground text-sm" style="margin-top:32px">%s</p>'
                 '<p class="text-sm" style="margin-top:24px"><a class="text-primary hover:underline" href="../../bsd/">pearOS BSD build</a> · '
                 '<a class="text-primary hover:underline" href="https://github.com/pearOS-bsd" target="_blank" rel="noopener noreferrer">Source code</a> · '
                 '<a class="text-primary hover:underline" href="../">All posts</a></p></article></section>' % e(p["status"]))
+        art += ad()
         ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "description": p["description"],
                "datePublished": p["date"], "dateModified": p["date"], "mainEntityOfPage": url, "image": SITE + "/assets/hero-desktop.webp",
                "author": {"@type": "Organization", "name": "Pear Software and Services"},
@@ -86,7 +96,7 @@ def main():
               '<meta property="article:published_time" content="%s">' % p["date"]))
     desc = "News from the development of pearOS: the open-source implementation of macOS on FreeBSD, what works and what does not yet."
     index = ('<section class="py-16 md:py-28 lg:py-20"><div class="container max-w-3xl"><h1 class="text-3xl font-semibold">pearOS blog</h1>'
-             '<p class="text-muted-foreground mt-2">%s</p>%s</div></section>' % (e(desc), cards(posts, "")))
+             '<p class="text-muted-foreground mt-2">%s</p>%s</div></section>' % (e(desc), cards(posts, ""))) + ad()
     write("blog/index.html", page(1, "Blog — pearOS", desc, SITE + "/blog/", index,
                                   [crumbs(("pearOS", SITE + "/"), ("Blog", SITE + "/blog/"))]))
     items = "".join("<item><title>%s</title><link>%s/blog/%s/</link><guid>%s/blog/%s/</guid><pubDate>%s</pubDate><description>%s</description></item>"
