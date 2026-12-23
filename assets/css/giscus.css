@@ -1,0 +1,5 @@
+/* giscus (the comment box of the forum) in the colours of pearos.xyz */
+@import url("https://giscus.app/themes/light.css");
+main { --color-canvas-default: #fbfcf6; --color-canvas-subtle: #ffffff; --color-fg-default: #1b1f18; --color-fg-muted: #66695f;
+  --color-border-default: #e6e8df; --color-btn-primary-bg: #1b1f18; --color-btn-primary-hover-bg: #33382e; --color-accent-fg: #2f6fd0; }
+.gsc-comment-box, .gsc-comment { border-radius: 12px; }

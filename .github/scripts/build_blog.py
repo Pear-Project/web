@@ -137,4 +137,5 @@ def main():
     print("posts", len(posts))
 
 
-main()
+if __name__ == "__main__":
+    main()
