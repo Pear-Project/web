@@ -12,6 +12,30 @@ from build_blog import SITE, ROOT, e, read, write
 OWNER, NAME = os.environ.get("GITHUB_REPOSITORY", "Pear-Project/web").split("/")
 REPO = "%s/%s" % (OWNER, NAME)
 NEW = "https://github.com/%s/discussions/new?category=general" % REPO
+# The forum is switched off.  To bring it back: set ENABLED = True, uncomment the triggers in .github/workflows/forum.yml
+# and run this script once (it rebuilds forum/, uncomments "Forum" in the menus and fills sitemap.xml again).
+ENABLED = False
+LINK = r'<a\b[^>]*?href="[^"]*?forum/"[^>]*>Forum</a>'
+
+
+def pages():
+    for base, dirs, files in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if not d.startswith(".") and d != "assets"]
+        for f in files:
+            if f.endswith((".html", ".php")):
+                yield os.path.relpath(os.path.join(base, f), ROOT)
+
+
+def switch_off():
+    """Take the forum off the site: menu links commented out, its pages and sitemap entries removed."""
+    shutil.rmtree(os.path.join(ROOT, "forum"), ignore_errors=True)
+    for p in pages():
+        s = read(p)
+        new = re.sub(r"(?<!<!--forum )" + LINK, lambda m: "<!--forum %s forum-->" % m.group(0), s)
+        if new != s:
+            write(p, new)
+    sm = read("sitemap.xml")
+    write("sitemap.xml", re.sub(r"\s*<url>\s*<loc>%s/forum/[^<]*</loc>.*?</url>" % re.escape(SITE), "", sm, flags=re.S))
 QUERY = """query($o:String!,$n:String!,$after:String){repository(owner:$o,name:$n){id discussions(first:50,after:$after,orderBy:{field:UPDATED_AT,direction:DESC}){
 pageInfo{hasNextPage endCursor} nodes{number title url createdAt updatedAt bodyHTML bodyText author{login avatarUrl} category{name id}
 comments(first:100){totalCount nodes{bodyHTML createdAt isMinimized author{login avatarUrl}
@@ -86,6 +110,16 @@ def reply_box(t, repo_id, live):
 
 
 def main():
+    if not ENABLED:
+        switch_off()
+        print("forum: switched off")
+        return
+    for p in pages():
+        s = read(p)
+        new = re.sub(r"<!--forum (" + LINK + r") forum-->", r"\1", s)
+        if new != s:
+            write(p, new)
+    os.makedirs(os.path.join(ROOT, "forum"), exist_ok=True)
     repo_id, topics = fetch()
     live = giscus_installed()
     for d in os.listdir(os.path.join(ROOT, "forum")):

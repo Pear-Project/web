@@ -2,12 +2,13 @@ name: Build the forum
 
 # The forum pages are static copies of the GitHub Discussions of this repository (.github/scripts/build_forum.py).
 on:
-  discussion:
-    types: [created, edited, deleted, transferred, category_changed]
-  discussion_comment:
-    types: [created, edited, deleted]
-  schedule:
-    - cron: "17 */3 * * *"   # catches moderation and renames that send no event
+  # The forum is switched off (ENABLED in build_forum.py); uncomment these to bring it back.
+#  discussion:
+#    types: [created, edited, deleted, transferred, category_changed]
+#  discussion_comment:
+#    types: [created, edited, deleted]
+#  schedule:
+#    - cron: "17 */3 * * *"   # catches moderation and renames that send no event
   workflow_dispatch:
 
 permissions:
