@@ -103,11 +103,12 @@ def main():
                  '<p class="text-muted-foreground mt-2 text-sm">%s</p><span class="text-muted-foreground text-xs">%d repl%s</span></a>'
                  % (t["number"], e(t["category"]["name"]), name, site.nice(t["updatedAt"][:10]), e(t["title"]), e(desc),
                     replies, "y" if replies == 1 else "ies"))
-        thread = message(t) + "".join(message(c) + "".join(message(r, True) for r in c["replies"]["nodes"]) for c in t["comments"]["nodes"])
+        first = message(t)  # stays when giscus takes the place of the replies (it does not show the opening post)
+        thread = "".join(message(c) + "".join(message(r, True) for r in c["replies"]["nodes"]) for c in t["comments"]["nodes"])
         main_html = CSS + ('<section class="py-16 md:py-28 lg:py-20"><article class="container max-w-3xl">'
                            '<nav class="text-muted-foreground text-xs" aria-label="Breadcrumb"><a class="hover:underline" href="../../">pearOS</a> / '
                            '<a class="hover:underline" href="../">Forum</a></nav><h1 class="text-3xl font-semibold mt-3">%s</h1>'
-                           '<div id="fm-thread">@@THREAD@@</div>@@REPLY@@</article></section>' % e(t["title"])) + site.ad()
+                           '@@FIRST@@<div id="fm-thread">@@THREAD@@</div>@@REPLY@@</article></section>' % e(t["title"])) + site.ad()
         ld = [{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": t["title"], "url": url,
                "datePublished": t["createdAt"], "dateModified": t["updatedAt"], "text": " ".join(t["bodyText"].split())[:5000],
                "author": {"@type": "Person", "name": (t["author"] or {}).get("login", "deleted user")},
@@ -115,7 +116,7 @@ def main():
               site.crumbs(("pearOS", SITE + "/"), ("Forum", SITE + "/forum/"), (t["title"], url))]
         page = site.page(2, t["title"] + " — pearOS forum", desc, url, main_html, ld, "article")
         # user text goes in after the relative paths of the shell were rewritten, so it is left as written
-        write("forum/%d/index.html" % t["number"], page.replace("@@THREAD@@", thread).replace("@@REPLY@@", reply_box(t, repo_id, live)))
+        write("forum/%d/index.html" % t["number"], page.replace("@@FIRST@@", first).replace("@@THREAD@@", thread).replace("@@REPLY@@", reply_box(t, repo_id, live)))
     desc = "The pearOS forum: questions, ideas and news about pearOS, the open-source implementation of macOS on FreeBSD."
     index = CSS + ('<section class="py-16 md:py-28 lg:py-20"><div class="container max-w-3xl"><h1 class="text-3xl font-semibold">pearOS forum</h1>'
                    '<p class="text-muted-foreground mt-2">%s</p><a class="fm-btn" href="%s" target="_blank" rel="noopener">New topic</a>@@ROWS@@</div></section>'
