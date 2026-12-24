@@ -56,6 +56,13 @@ def ad():
     return shell[i:shell.index("</section>", i) + len("</section>")]
 
 
+def figure(i):
+    u = "../../assets/images/blog/" + i["src"]
+    return ('<figure style="margin-top:16px"><a href="%s" target="_blank" rel="noopener"><img src="%s" alt="%s" width="%d" height="%d" '
+            'loading="lazy" decoding="async" class="rounded-xl border" style="width:100%%;height:auto"></a></figure>'
+            % (u, u, e(i["alt"]), i["width"], i["height"]))
+
+
 def crumbs(*items):
     return {"@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(items)]}
@@ -78,8 +85,8 @@ def main():
                '<a class="hover:underline" href="../">Blog</a></nav>'
                '<h1 class="text-3xl font-semibold mt-3">%s</h1><p class="text-muted-foreground text-xs mt-2"><time datetime="%s">%s</time></p>'
                '<p class="mt-6">%s</p>' % (e(p["title"]), p["date"], nice(p["date"]), e(p["intro"])))
-        parts = ['<h2 class="text-xl font-semibold" style="margin-top:32px">%s</h2><p class="text-muted-foreground mt-2">%s</p>'
-                 % (e(h), e(t)) for h, t in p["sections"]]
+        parts = ['<h2 class="text-xl font-semibold" style="margin-top:32px">%s</h2><p class="text-muted-foreground mt-2">%s</p>%s'
+                 % (e(sec[0]), e(sec[1]), figure(sec[2]) if len(sec) > 2 else "") for sec in p["sections"]]
         parts.insert((len(parts) + 1) // 2, '<div style="margin-top:32px">%s</div>' % ad())
         art += "".join(parts)
         art += ('<p class="text-muted-foreground text-sm" style="margin-top:32px">%s</p>'
