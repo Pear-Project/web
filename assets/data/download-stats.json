@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T16:08:07Z",
-  "total_all_time": 80518,
-  "last_30d": 19813,
-  "last_24h": 513,
+  "generated_at": "2026-12-28T17:07:49Z",
+  "total_all_time": 80559,
+  "last_30d": 19822,
+  "last_24h": 535,
   "by_file": [
     {
       "file": "iso/pearOS-Goldwing-Beta-2026.11-x86_64.iso",
@@ -55,8 +55,8 @@
     {
       "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
-      "downloads": "3456",
-      "bytes": 7515584593920
+      "downloads": "3466",
+      "bytes": 7537331077120
     },
     {
       "file": "iso/pearOS-NiceC0re-2026.09-x86_64.iso",
@@ -91,8 +91,8 @@
     {
       "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
-      "downloads": "5042",
-      "bytes": 17522071986176
+      "downloads": "5072",
+      "bytes": 17626328662016
     },
     {
       "file": "iso/pearOS-NiceC0re-2026.11-x86_64.iso",
@@ -103,8 +103,8 @@
     {
       "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "paid",
-      "downloads": "60",
-      "bytes": 208513351680
+      "downloads": "61",
+      "bytes": 211988574208
     },
     {
       "file": "iso/pearOS-NiceC0re-2026.10-x86_64.iso",
@@ -142,13 +142,13 @@
       "date": "2026-09-29",
       "file": "iso/pearOS-NiceC0re-2026.09-x86_64.iso",
       "tier": "free",
-      "downloads": 249
+      "downloads": 200
     },
     {
       "date": "2026-09-29",
       "file": "iso/pearOS-Goldwing-Beta-2026.09-x86_64.iso",
       "tier": "free",
-      "downloads": 116
+      "downloads": 98
     },
     {
       "date": "2026-09-30",
@@ -1172,13 +1172,13 @@
     },
     {
       "date": "2026-11-04",
-      "file": "iso/pearOS-NiceC0re-2026.10-x86_64.iso",
+      "file": "iso/pearOS-Goldwing-Beta-2026.11-x86_64.iso",
       "tier": "paid",
       "downloads": 1
     },
     {
       "date": "2026-11-04",
-      "file": "iso/pearOS-Goldwing-Beta-2026.11-x86_64.iso",
+      "file": "iso/pearOS-NiceC0re-2026.10-x86_64.iso",
       "tier": "paid",
       "downloads": 1
     },
@@ -2848,63 +2848,45 @@
       "date": "2026-12-28",
       "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
-      "downloads": 236
+      "downloads": 266
     },
     {
       "date": "2026-12-28",
       "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
-      "downloads": 90
+      "downloads": 100
+    },
+    {
+      "date": "2026-12-28",
+      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "tier": "paid",
+      "downloads": 1
     }
   ],
   "hourly": [
     {
-      "hour": "2026-12-26 16:00:00",
+      "hour": "2026-12-26 17:00:00",
+      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 11
+    },
+    {
+      "hour": "2026-12-26 17:00:00",
       "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 18
     },
     {
-      "hour": "2026-12-26 16:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
-      "tier": "paid",
-      "downloads": 1
-    },
-    {
-      "hour": "2026-12-26 16:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 14
-    },
-    {
-      "hour": "2026-12-26 16:00:00",
+      "hour": "2026-12-26 18:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.11-arm64.img.xz",
       "tier": "free",
-      "downloads": 4
-    },
-    {
-      "hour": "2026-12-26 17:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 20
-    },
-    {
-      "hour": "2026-12-26 17:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 14
+      "downloads": 1
     },
     {
       "hour": "2026-12-26 18:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 3
-    },
-    {
-      "hour": "2026-12-26 18:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.11-arm64.img.xz",
-      "tier": "free",
-      "downloads": 1
     },
     {
       "hour": "2026-12-26 18:00:00",
@@ -2926,21 +2908,21 @@
     },
     {
       "hour": "2026-12-26 20:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 13
-    },
-    {
-      "hour": "2026-12-26 20:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 8
     },
     {
-      "hour": "2026-12-26 21:00:00",
+      "hour": "2026-12-26 20:00:00",
       "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
-      "downloads": 10
+      "downloads": 13
+    },
+    {
+      "hour": "2026-12-26 21:00:00",
+      "file": "iso/pearOS-Goldwing-Beta-2026.11-arm64.img.xz",
+      "tier": "free",
+      "downloads": 1
     },
     {
       "hour": "2026-12-26 21:00:00",
@@ -2950,7 +2932,13 @@
     },
     {
       "hour": "2026-12-26 21:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.11-arm64.img.xz",
+      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 10
+    },
+    {
+      "hour": "2026-12-26 22:00:00",
+      "file": "iso/pearOS-NiceC0re-2026.11-x86_64.iso",
       "tier": "free",
       "downloads": 1
     },
@@ -2959,12 +2947,6 @@
       "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 3
-    },
-    {
-      "hour": "2026-12-26 22:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.11-x86_64.iso",
-      "tier": "free",
-      "downloads": 1
     },
     {
       "hour": "2026-12-26 22:00:00",
@@ -2986,21 +2968,15 @@
     },
     {
       "hour": "2026-12-27 00:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 8
-    },
-    {
-      "hour": "2026-12-27 00:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 7
     },
     {
-      "hour": "2026-12-27 01:00:00",
+      "hour": "2026-12-27 00:00:00",
       "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
-      "downloads": 12
+      "downloads": 8
     },
     {
       "hour": "2026-12-27 01:00:00",
@@ -3009,10 +2985,10 @@
       "downloads": 2
     },
     {
-      "hour": "2026-12-27 02:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
+      "hour": "2026-12-27 01:00:00",
+      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
-      "downloads": 3
+      "downloads": 12
     },
     {
       "hour": "2026-12-27 02:00:00",
@@ -3021,10 +2997,10 @@
       "downloads": 11
     },
     {
-      "hour": "2026-12-27 03:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "hour": "2026-12-27 02:00:00",
+      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
-      "downloads": 6
+      "downloads": 3
     },
     {
       "hour": "2026-12-27 03:00:00",
@@ -3033,16 +3009,22 @@
       "downloads": 6
     },
     {
-      "hour": "2026-12-27 04:00:00",
+      "hour": "2026-12-27 03:00:00",
       "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
-      "downloads": 12
+      "downloads": 6
     },
     {
       "hour": "2026-12-27 04:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 3
+    },
+    {
+      "hour": "2026-12-27 04:00:00",
+      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 12
     },
     {
       "hour": "2026-12-27 05:00:00",
@@ -3070,27 +3052,27 @@
     },
     {
       "hour": "2026-12-27 07:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
-      "downloads": 15
+      "downloads": 6
     },
     {
       "hour": "2026-12-27 07:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
+      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
-      "downloads": 6
-    },
-    {
-      "hour": "2026-12-27 08:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 6
+      "downloads": 15
     },
     {
       "hour": "2026-12-27 08:00:00",
       "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 17
+    },
+    {
+      "hour": "2026-12-27 08:00:00",
+      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 6
     },
     {
       "hour": "2026-12-27 09:00:00",
@@ -3124,15 +3106,15 @@
     },
     {
       "hour": "2026-12-27 11:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 6
-    },
-    {
-      "hour": "2026-12-27 11:00:00",
       "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 12
+    },
+    {
+      "hour": "2026-12-27 11:00:00",
+      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 6
     },
     {
       "hour": "2026-12-27 12:00:00",
@@ -3148,15 +3130,15 @@
     },
     {
       "hour": "2026-12-27 13:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 21
-    },
-    {
-      "hour": "2026-12-27 13:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 2
+    },
+    {
+      "hour": "2026-12-27 13:00:00",
+      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 21
     },
     {
       "hour": "2026-12-27 14:00:00",
@@ -3172,6 +3154,12 @@
     },
     {
       "hour": "2026-12-27 15:00:00",
+      "file": "iso/pearOS-Goldwing-Beta-2026.11-arm64.img.xz",
+      "tier": "free",
+      "downloads": 3
+    },
+    {
+      "hour": "2026-12-27 15:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 10
@@ -3181,18 +3169,6 @@
       "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 10
-    },
-    {
-      "hour": "2026-12-27 15:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.11-arm64.img.xz",
-      "tier": "free",
-      "downloads": 3
-    },
-    {
-      "hour": "2026-12-27 16:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.11-x86_64.iso",
-      "tier": "free",
-      "downloads": 6
     },
     {
       "hour": "2026-12-27 16:00:00",
@@ -3207,10 +3183,16 @@
       "downloads": 4
     },
     {
+      "hour": "2026-12-27 16:00:00",
+      "file": "iso/pearOS-NiceC0re-2026.11-x86_64.iso",
+      "tier": "free",
+      "downloads": 6
+    },
+    {
       "hour": "2026-12-27 17:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
-      "tier": "paid",
-      "downloads": 2
+      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 3
     },
     {
       "hour": "2026-12-27 17:00:00",
@@ -3220,9 +3202,15 @@
     },
     {
       "hour": "2026-12-27 17:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
+      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "tier": "paid",
+      "downloads": 2
+    },
+    {
+      "hour": "2026-12-27 18:00:00",
+      "file": "iso/pearOS-NiceC0re-2026.11-x86_64.iso",
       "tier": "free",
-      "downloads": 3
+      "downloads": 2
     },
     {
       "hour": "2026-12-27 18:00:00",
@@ -3238,15 +3226,21 @@
     },
     {
       "hour": "2026-12-27 18:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.11-x86_64.iso",
-      "tier": "free",
-      "downloads": 2
-    },
-    {
-      "hour": "2026-12-27 18:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 9
+    },
+    {
+      "hour": "2026-12-27 19:00:00",
+      "file": "iso/pearOS-Goldwing-Beta-2026.11-arm64.img.xz",
+      "tier": "free",
+      "downloads": 1
+    },
+    {
+      "hour": "2026-12-27 19:00:00",
+      "file": "iso/pearOS-NiceC0re-2026.11-x86_64.iso",
+      "tier": "free",
+      "downloads": 1
     },
     {
       "hour": "2026-12-27 19:00:00",
@@ -3262,21 +3256,9 @@
     },
     {
       "hour": "2026-12-27 19:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.11-arm64.img.xz",
-      "tier": "free",
-      "downloads": 1
-    },
-    {
-      "hour": "2026-12-27 19:00:00",
       "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "paid",
       "downloads": 4
-    },
-    {
-      "hour": "2026-12-27 19:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.11-x86_64.iso",
-      "tier": "free",
-      "downloads": 1
     },
     {
       "hour": "2026-12-27 20:00:00",
@@ -3292,15 +3274,15 @@
     },
     {
       "hour": "2026-12-27 21:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 8
-    },
-    {
-      "hour": "2026-12-27 21:00:00",
       "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 14
+    },
+    {
+      "hour": "2026-12-27 21:00:00",
+      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 8
     },
     {
       "hour": "2026-12-27 22:00:00",
@@ -3316,15 +3298,15 @@
     },
     {
       "hour": "2026-12-27 23:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 7
-    },
-    {
-      "hour": "2026-12-27 23:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 1
+    },
+    {
+      "hour": "2026-12-27 23:00:00",
+      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 7
     },
     {
       "hour": "2026-12-28 00:00:00",
@@ -3340,45 +3322,45 @@
     },
     {
       "hour": "2026-12-28 01:00:00",
+      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 5
+    },
+    {
+      "hour": "2026-12-28 01:00:00",
+      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 9
+    },
+    {
+      "hour": "2026-12-28 01:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.11-arm64.img.xz",
       "tier": "free",
       "downloads": 1
     },
     {
-      "hour": "2026-12-28 01:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 9
-    },
-    {
-      "hour": "2026-12-28 01:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 5
-    },
-    {
-      "hour": "2026-12-28 02:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 5
-    },
-    {
       "hour": "2026-12-28 02:00:00",
       "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 9
     },
     {
-      "hour": "2026-12-28 03:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "hour": "2026-12-28 02:00:00",
+      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
-      "downloads": 9
+      "downloads": 5
     },
     {
       "hour": "2026-12-28 03:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 2
+    },
+    {
+      "hour": "2026-12-28 03:00:00",
+      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 9
     },
     {
       "hour": "2026-12-28 04:00:00",
@@ -3394,12 +3376,6 @@
     },
     {
       "hour": "2026-12-28 05:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 2
-    },
-    {
-      "hour": "2026-12-28 05:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.11-arm64.img.xz",
       "tier": "free",
       "downloads": 2
@@ -3411,16 +3387,22 @@
       "downloads": 15
     },
     {
-      "hour": "2026-12-28 06:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "hour": "2026-12-28 05:00:00",
+      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
-      "downloads": 4
+      "downloads": 2
     },
     {
       "hour": "2026-12-28 06:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 1
+    },
+    {
+      "hour": "2026-12-28 06:00:00",
+      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 4
     },
     {
       "hour": "2026-12-28 07:00:00",
@@ -3448,6 +3430,12 @@
     },
     {
       "hour": "2026-12-28 09:00:00",
+      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 3
+    },
+    {
+      "hour": "2026-12-28 09:00:00",
       "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 10
@@ -3460,21 +3448,9 @@
     },
     {
       "hour": "2026-12-28 09:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 3
-    },
-    {
-      "hour": "2026-12-28 09:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.11-arm64.img.xz",
       "tier": "free",
       "downloads": 2
-    },
-    {
-      "hour": "2026-12-28 10:00:00",
-      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 5
     },
     {
       "hour": "2026-12-28 10:00:00",
@@ -3483,16 +3459,22 @@
       "downloads": 20
     },
     {
-      "hour": "2026-12-28 11:00:00",
+      "hour": "2026-12-28 10:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
-      "downloads": 9
+      "downloads": 5
     },
     {
       "hour": "2026-12-28 11:00:00",
       "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 25
+    },
+    {
+      "hour": "2026-12-28 11:00:00",
+      "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 9
     },
     {
       "hour": "2026-12-28 11:00:00",
@@ -3520,12 +3502,6 @@
     },
     {
       "hour": "2026-12-28 13:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 17
-    },
-    {
-      "hour": "2026-12-28 13:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.11-arm64.img.xz",
       "tier": "free",
       "downloads": 5
@@ -3535,6 +3511,18 @@
       "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 9
+    },
+    {
+      "hour": "2026-12-28 13:00:00",
+      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 17
+    },
+    {
+      "hour": "2026-12-28 14:00:00",
+      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 21
     },
     {
       "hour": "2026-12-28 14:00:00",
@@ -3549,16 +3537,10 @@
       "downloads": 10
     },
     {
-      "hour": "2026-12-28 14:00:00",
+      "hour": "2026-12-28 15:00:00",
       "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
-      "downloads": 21
-    },
-    {
-      "hour": "2026-12-28 15:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.11-x86_64.iso",
-      "tier": "free",
-      "downloads": 1
+      "downloads": 19
     },
     {
       "hour": "2026-12-28 15:00:00",
@@ -3568,15 +3550,9 @@
     },
     {
       "hour": "2026-12-28 15:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "file": "iso/pearOS-NiceC0re-2026.11-x86_64.iso",
       "tier": "free",
-      "downloads": 19
-    },
-    {
-      "hour": "2026-12-28 16:00:00",
-      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
-      "tier": "free",
-      "downloads": 3
+      "downloads": 1
     },
     {
       "hour": "2026-12-28 16:00:00",
@@ -3586,7 +3562,25 @@
     },
     {
       "hour": "2026-12-28 16:00:00",
+      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 32
+    },
+    {
+      "hour": "2026-12-28 16:00:00",
+      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
+      "tier": "paid",
+      "downloads": 1
+    },
+    {
+      "hour": "2026-12-28 16:00:00",
       "file": "iso/pearOS-Goldwing-Beta-2026.12-x86_64.iso",
+      "tier": "free",
+      "downloads": 11
+    },
+    {
+      "hour": "2026-12-28 17:00:00",
+      "file": "iso/pearOS-NiceC0re-2026.12-x86_64.iso",
       "tier": "free",
       "downloads": 1
     }
@@ -3594,19 +3588,19 @@
   "by_country": [
     {
       "country": "US",
-      "downloads": 10549
+      "downloads": 10559
     },
     {
       "country": "IN",
-      "downloads": 7348
+      "downloads": 7354
     },
     {
       "country": "BR",
-      "downloads": 4235
+      "downloads": 4236
     },
     {
       "country": "DE",
-      "downloads": 4068
+      "downloads": 4074
     },
     {
       "country": "CN",
@@ -3618,7 +3612,7 @@
     },
     {
       "country": "ID",
-      "downloads": 2919
+      "downloads": 2920
     },
     {
       "country": "IT",
@@ -3630,21 +3624,21 @@
     },
     {
       "country": "PL",
-      "downloads": 2110
+      "downloads": 2111
     }
   ],
   "by_referrer": [
     {
       "referrer": "pearos.xyz",
-      "downloads": 72007
+      "downloads": 72040
     },
     {
       "referrer": "direct",
-      "downloads": 6876
+      "downloads": 6883
     },
     {
       "referrer": "iso.pearos.xyz",
-      "downloads": 1571
+      "downloads": 1572
     },
     {
       "referrer": "",
@@ -3682,23 +3676,23 @@
     },
     {
       "hour": 1,
-      "downloads": 2431
+      "downloads": 2432
     },
     {
       "hour": 2,
-      "downloads": 2231
+      "downloads": 2234
     },
     {
       "hour": 3,
-      "downloads": 2468
+      "downloads": 2469
     },
     {
       "hour": 4,
-      "downloads": 2410
+      "downloads": 2408
     },
     {
       "hour": 5,
-      "downloads": 2419
+      "downloads": 2421
     },
     {
       "hour": 6,
@@ -3714,77 +3708,77 @@
     },
     {
       "hour": 9,
-      "downloads": 3501
+      "downloads": 3502
     },
     {
       "hour": 10,
-      "downloads": 3748
+      "downloads": 3746
     },
     {
       "hour": 11,
-      "downloads": 3747
+      "downloads": 3748
     },
     {
       "hour": 12,
-      "downloads": 3966
+      "downloads": 3963
     },
     {
       "hour": 13,
-      "downloads": 4595
+      "downloads": 4594
     },
     {
       "hour": 14,
-      "downloads": 4706
+      "downloads": 4700
     },
     {
       "hour": 15,
-      "downloads": 4464
+      "downloads": 4462
     },
     {
       "hour": 16,
-      "downloads": 4726
+      "downloads": 4770
     },
     {
       "hour": 17,
-      "downloads": 4367
+      "downloads": 4368
     },
     {
       "hour": 18,
-      "downloads": 4033
+      "downloads": 4031
     },
     {
       "hour": 19,
-      "downloads": 3651
+      "downloads": 3653
     },
     {
       "hour": 20,
-      "downloads": 3480
+      "downloads": 3479
     },
     {
       "hour": 21,
-      "downloads": 3157
+      "downloads": 3155
     },
     {
       "hour": 22,
-      "downloads": 2621
+      "downloads": 2623
     },
     {
       "hour": 23,
-      "downloads": 2490
+      "downloads": 2491
     }
   ],
   "friend_all_time": 40,
   "friend_last_24h": 0,
   "donations": {
-    "generated_at": "2026-12-28T16:08:07.940Z",
+    "generated_at": "2026-12-28T17:07:49.410Z",
     "all_time": {
+      "usd": {
+        "amount_cents": 112009,
+        "count": 285
+      },
       "eur": {
         "amount_cents": 44897,
         "count": 120
-      },
-      "usd": {
-        "amount_cents": 111610,
-        "count": 284
       },
       "gbp": {
         "amount_cents": 6733,
@@ -3800,13 +3794,13 @@
       }
     },
     "last_30d": {
+      "usd": {
+        "amount_cents": 30676,
+        "count": 59
+      },
       "eur": {
         "amount_cents": 9781,
         "count": 20
-      },
-      "usd": {
-        "amount_cents": 30277,
-        "count": 58
       },
       "gbp": {
         "amount_cents": 2195,
@@ -3818,16 +3812,24 @@
       }
     },
     "last_24h": {
+      "usd": {
+        "amount_cents": 1398,
+        "count": 2
+      },
       "eur": {
         "amount_cents": 599,
-        "count": 1
-      },
-      "usd": {
-        "amount_cents": 999,
         "count": 1
       }
     },
     "charges": [
+      {
+        "id_suffix": "0w5SKU",
+        "amount_cents": 399,
+        "currency": "usd",
+        "created": "2026-12-28T16:47:56.000Z",
+        "partially_refunded": false,
+        "product": "donation"
+      },
       {
         "id_suffix": "k5t21m",
         "amount_cents": 599,
@@ -7357,7 +7359,7 @@
     }
   },
   "ad_revenue": {
-    "generated_at": "2026-12-28T16:08:07Z",
+    "generated_at": "2026-12-28T17:07:49Z",
     "all_time": {
       "usd": {
         "amount_cents": 123080
